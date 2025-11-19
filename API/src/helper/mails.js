@@ -17,8 +17,8 @@ function sendVerifMail(link, name, email) {
     var transporter = nodemailer.createTransport({
         service: 'gmail',
         auth: {
-            user: 'aallali.online@gmail.com',
-            pass: 'Blackflour99+'
+            user: 'example@example.com',
+            pass: 'ExamplePass'
         }
     });
 
@@ -46,8 +46,8 @@ function sendRestMail(email, token, username) {
     var transporter = nodemailer.createTransport({
         service: 'gmail',
         auth: {
-            user: 'aallali.online@gmail.com',
-            pass: 'Blackflour99+'
+            user: 'example@example.com',
+            pass: 'ExamplePass'
         }
     });
 
